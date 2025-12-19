@@ -1,3 +1,4 @@
+import 'package:erp/screens/tasks/task_functionlity/list_of_staff/add_new_staff.dart';
 import 'package:flutter/material.dart';
 
 class StaffListScreen extends StatefulWidget {
@@ -94,6 +95,10 @@ class _StaffListScreenState extends State<StaffListScreen> {
                 ElevatedButton.icon(
                   onPressed: () {
                     // Navigate to Add Staff Screen
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => AddNewStaff()),
+                    );
                   },
                   icon: const Icon(Icons.add),
                   label: const Text("Add New"),
@@ -194,7 +199,7 @@ class _StaffListScreenState extends State<StaffListScreen> {
                               },
                             ),
                           ),
-                          SizedBox(width: 4,),
+                          SizedBox(width: 4),
                           const SizedBox(width: 0),
                           Container(
                             width: 28,
